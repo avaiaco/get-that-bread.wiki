@@ -34,16 +34,39 @@ The backend of Get That Bread uses Firebase as its cloud services provider, offe
 ### Key Components
 - **Firebase Authentication:** Manages user logins, signups, and identity verification. Methods supported: Email and Password authentication.
 - **Cloud Firestore:**
-> - Stores user data, recipes, and receipts scanned:
-  > - User data
-  > - Recipes
-  > - NPS Survey Results
-  > - Profile Photos and Usernames
-  > - UID
+> Stores user data, recipes, and receipts scanned:
+> - User data
+> - Recipes
+> - NPS Survey Results
+> - Profile Photos and Usernames
+> - UID
 - **Firebase Analytics:**
 > - Tracks onboarding completion
 > - Logs button click frequencies
 > - Monitors feature adoption and active user retention
 
+## User Authentication and Account Creation
+**Purpose:** Enable secure user access and personalized features.
+
+**Firebase Authentication:**
+- Login and registration (Email/Password)
+- Post-login session management
+
+**Firestore:**
+- User profile data
+- Saved receipts and recipes
+- Money saved
+- Activity logs (e.g., recent login times, feature usage)
+
 ## Summary
 The architecture of Get That Bread combines a visually intuitive frontend built in FlutterFlow with a powerful Firebase backend that ensures speed, reliability, and scalability. With modular design, real-time updates, and detailed analytics, the app offers both users and developers a responsive and adaptable experience.
+
+### Interaction Summary
+Frontend ↔ Backend:
+- Firebase Authentication handles user identity
+- Firestore manages structured user and receipt data
+- Firebase Analytics feeds user interaction insights
+Example: When a user saves a favorite recipe -
+- Frontend sends confirmation via Firebase function
+- Firestore updates user's favorited list
+- Analytics logs the event

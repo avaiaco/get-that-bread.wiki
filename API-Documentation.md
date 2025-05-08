@@ -6,16 +6,16 @@ Request and Response Formats: Details of the expected request and response forma
 Authentication: Description of any authentication mechanisms used (e.g. API keys and how they are managed).
 
 ## API Endpoints
-1. Google Gemini API for BreadBot
+1. Google Gemini API for Daily Recipe
 
 Base URL:
 https://myai-blrtic52wa-uc.a.run.app
 
 Endpoint:
-/api/v0/gtb/[breadbot].json
+/api/v0/gtb/[recipes].json
 
 Request Method:
-GET
+POST
 
 Purpose:
 This endpoint returns a generated recipe for the user.
@@ -29,5 +29,31 @@ The API returns a JSON with various a gluten free recipe. An example is given:
 }
 
 Authentication
-This API does not require any authentication.
+This API is authenticated through Firebase.
+
+
+## API Endpoints
+2. Google Gemini API for the ChatBot
+
+Base URL:
+https://myai-2xyl3drhhq-uc.a.run.app
+
+Endpoint:
+/api/v0/gtb/[breadbot].json
+
+Request Method:
+POST
+
+Purpose:
+User submits a prompt for the API to analyze, and the API returns a resposne.
+
+Body:
+The API returns a JSON with a response.
+
+{
+"prompt": "f"
+"response_text": "I don't understand. Please provide more information."
+}
+
+Authentication: Authentication is done via Firebase
 

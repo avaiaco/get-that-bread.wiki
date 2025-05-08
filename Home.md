@@ -1,6 +1,6 @@
 Welcome to the get-that-bread wiki!
 
-Table of Contents:
+**Table of Contents:**
 
 # What Is Get That Bread?
 **Goal:** Get That Bread aims to assist individuals with celiac disease or gluten intolerance track their spending on gluten-free products, help celiac individuals with writing off gluten-free food from their taxes as medical expenses, instead of writing an itemized list out by hand. The main goal of Get That Bread is to aid its users and create an environment where gluten-free individuals can feel welcome and understood. 

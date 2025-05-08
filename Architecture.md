@@ -16,5 +16,26 @@ The frontend of Get That Bread is built using FlutterFlow, a low-code developmen
 > - Containers:
 > - Text Fields: 
 > - Custom Sidebar: The sidebar is a quick and easy way to navigate between the different pages from the Home Page of Get That Bread
+- **UI Design:** Initial visual design is created in Figma to ensure branding consistency and UX clarity. After approval, these designs are implemented in FlutterFlow where they are connected to backend logic.
+
+### Libraries and Tools
+- **FlutterFlow**: Main frontend development environment.
+- **Figma**: Used for UI/UX prototyping and design consistency.
+
+### Interaction with Backend
+- Authenticating a user via Firebase Auth.
+- Saving recipes and updating favorited lists using the Firestore Database.
+- Keeping track of money saved using Firebase storage.
+- Fetching analytics on user retention or button click behavior.
 
 ## Backend Architecture
+The backend of Get That Bread uses Firebase as its cloud services provider, offering real-time capabilities and seamless integration with FlutterFlow. Firebase tools used in the backend include Firestore (NoSQL database), Firebase Authentication, and Firebase Analytics.
+
+### Key Components
+- **Firebase Authentication:** Manages user logins, signups, and identity verification.
+- **Cloud Firestore:**
+> - Stores user data, recipes, and receipts scanned.
+- 
+
+## Summary
+The architecture of Get That Bread combines a visually intuitive frontend built in FlutterFlow with a powerful Firebase backend that ensures speed, reliability, and scalability. With modular design, real-time updates, and detailed analytics, the app offers both users and developers a responsive and adaptable experience.
